@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Vigie</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffcd00' d='M0 1h8v14H0z'/%3E%3Cpath fill='%230a3d91' d='M8 1h8v14H8z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="wall.css">
+<script type="module" src="wall.js"></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="flag-needs_you" viewBox="0 0 30 22"><path fill="#ffcd00" d="M0 0h15v22H0z"/><path fill="#0a3d91" d="M15 0h15v22H15z"/></symbol>
+  <symbol id="flag-working" viewBox="0 0 30 22"><path fill="#fff" d="M0 0h13v22H0z"/><path fill="#1f5fc4" d="M13 0h17l-7 11 7 11H13z"/><path fill="none" stroke="#1f5fc4" d="M13 .5H.5v21H13"/></symbol>
+  <symbol id="flag-unread" viewBox="0 0 30 22"><path fill="#1f5fc4" d="M0 0h30v22H0z"/><path fill="#fff" d="M0 4.4h30v13.2H0z"/><path fill="#d0202f" d="M0 8.8h30v4.4H0z"/></symbol>
+  <symbol id="flag-idle" viewBox="0 0 30 22"><path fill="#1f5fc4" d="M0 0h30v22H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 22M30 0L0 22"/></symbol>
+  <symbol id="flag-unknown" viewBox="0 0 30 22"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" d="M1 1h28v20H1z"/></symbol>
+</svg>
+<header>
+  <h1 id="waiting" aria-live="polite">Vigie</h1>
+  <p id="others"></p>
+  <button id="alerts" type="button" hidden></button>
+</header>
+<p id="stale" role="alert" hidden></p>
+<main id="wall"></main>
+<div id="empty"><p id="empty-title">Connexion au serveur…</p><p id="empty-hint"></p></div>
+
+<template id="card">
+  <article class="card">
+    <div class="inner">
+      <div class="head">
+        <svg class="flag" aria-hidden="true"><use></use></svg>
+        <h2><a class="title"></a></h2>
+        <p class="project"></p>
+      </div>
+      <p class="status"><span class="state"></span> <time class="since"></time></p>
+      <p class="question"></p>
+      <p class="action"><b class="kind"></b> <span class="label"></span></p>
+      <div class="plan"><div class="steps" aria-hidden="true"></div><p class="plan-text"><b class="ratio"></b> <span class="current"></span></p></div>
+      <p class="text"></p>
+      <div class="side">
+        <ul class="crew"></ul>
+        <p class="crew-more"></p>
+        <div class="wake" role="img" aria-label="Activité des 30 dernières minutes"></div>
+        <p class="foot"><span class="span">30 dernières minutes</span><span class="tokens"></span></p>
+      </div>
+    </div>
+  </article>
+</template>
+</body>
+</html>

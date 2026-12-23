@@ -1,0 +1,8 @@
+{
+  "name": "vigie",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "type": "module",
+  "scripts": { "start": "node core/server.mjs", "demo": "node core/server.mjs --demo", "test": "node --test core/ wall/" }
+}

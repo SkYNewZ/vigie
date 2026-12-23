@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigie</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="scene.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<main id="stage">
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <canvas id="life" aria-hidden="true"></canvas>
+  <header>
+    <h1 id="headline" role="status">Connexion…</h1>
+    <p id="counts"></p>
+    <p id="stale" role="alert" hidden></p>
+  </header>
+  <nav id="labels" aria-label="Sessions"></nav>
+  <p id="empty" hidden>Personne à l’eau. Lance une session Claude Code et son plongeur apparaîtra ici.</p>
+  <dl id="legend">
+    <div><dt>Profondeur</dt><dd>contexte rempli</dd></div>
+    <div><dt>Bulles et palmage</dt><dd>activité récente</dd></div>
+    <div><dt>Nœuds du fil</dt><dd>étapes du plan</dd></div>
+    <div><dt>Petits plongeurs</dt><dd>sous-agents actifs</dd></div>
+    <div><dt>Couleur du bloc</dt><dd>projet</dd></div>
+    <div><dt>Silhouette creuse</dt><dd>état inconnu</dd></div>
+    <div><dt>Debout à bord</dt><dd>fini, à lire</dd></div>
+    <div><dt>Assis à bord</dt><dd>au repos</dd></div>
+    <div><dt>Houle</dt><dd>activité totale</dd></div>
+    <div><dt>Pavillon Alpha</dt><dd>du monde au travail</dd></div>
+  </dl>
+  <aside id="slate" role="tooltip" hidden></aside>
+</main>
+</body>
+</html>
